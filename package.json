@@ -7,7 +7,7 @@
   "author": "Katrina Owen",
   "license": "MIT",
   "devDependencies": {
-    "babel-eslint": "^8.0.0",
+    "babel-eslint": "^8.2.6",
     "eslint": "^4.10.0",
     "eslint-config-airbnb-base": "^12.1.0",
     "eslint-config-airbnb-es5": "^1.2.0",
